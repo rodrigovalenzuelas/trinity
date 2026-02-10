@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trinity - Daily Cosmic Reading</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3713ec",
+                        "primary-glow": "#5b37fc",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0a0a1a",
+                        "background-dark-end": "#1a0a2e",
+                        "card-bg": "rgba(30, 30, 45, 0.4)",
+                        "card-border": "rgba(255, 255, 255, 0.1)",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "sans": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                    backgroundImage: {
+                        'cosmic-gradient': 'linear-gradient(135deg, #0a0a1a 0%, #1a0a2e 100%)',
+                        'glass-gradient': 'linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .neon-text {
+            text-shadow: 0 0 10px rgba(55, 19, 236, 0.5);
+        }
+
+        .planet-glow {
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.15);
+        }
+        
+        /* Subtle star background animation */
+        @keyframes twinkle {
+            0% { opacity: 0.3; }
+            50% { opacity: 0.8; }
+            100% { opacity: 0.3; }
+        }
+        
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 3s infinite ease-in-out;
+        }
+
+        /* Scrollbar customization */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a1a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2b2839; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3713ec; 
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-white overflow-x-hidden min-h-screen relative">
+<!-- Background Stars Effect -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+<div class="star w-1 h-1 top-10 left-10" style="animation-delay: 0s;"></div>
+<div class="star w-0.5 h-0.5 top-20 right-40" style="animation-delay: 1s;"></div>
+<div class="star w-1 h-1 bottom-40 left-1/4" style="animation-delay: 2s;"></div>
+<div class="star w-0.5 h-0.5 top-1/3 right-10" style="animation-delay: 0.5s;"></div>
+<div class="star w-1 h-1 bottom-10 right-1/3" style="animation-delay: 1.5s;"></div>
+<!-- Gradient Mesh Overlay -->
+<div class="absolute inset-0 bg-cosmic-gradient opacity-90"></div>
+<!-- Radial Glow top right -->
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/20 blur-[120px] rounded-full translate-x-1/3 -translate-y-1/3"></div>
+<!-- Radial Glow bottom left -->
+<div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-purple-900/20 blur-[100px] rounded-full -translate-x-1/3 translate-y-1/3"></div>
+</div>
+<div class="relative z-10 flex h-screen overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="hidden md:flex flex-col w-64 h-full border-r border-white/10 glass-panel">
+<div class="p-6 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-purple-600 flex items-center justify-center shadow-[0_0_15px_rgba(55,19,236,0.5)]">
+<span class="material-symbols-outlined text-white text-lg">all_inclusive</span>
+</div>
+<div>
+<h1 class="text-white text-lg font-bold tracking-wide">Trinity</h1>
+<p class="text-[#a19db9] text-xs font-normal">Cosmic Insights</p>
+</div>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-[#a19db9] hover:text-white hover:bg-white/5 rounded-xl transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">dashboard</span>
+<span class="font-medium text-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-primary/20 text-white rounded-xl border border-primary/30 shadow-[0_0_10px_rgba(55,19,236,0.2)]" href="#">
+<span class="material-symbols-outlined text-primary-glow filled">star</span>
+<span class="font-medium text-sm">Horoscope</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#a19db9] hover:text-white hover:bg-white/5 rounded-xl transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">pie_chart</span>
+<span class="font-medium text-sm">Charts</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#a19db9] hover:text-white hover:bg-white/5 rounded-xl transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">auto_awesome</span>
+<span class="font-medium text-sm">Tarot</span>
+</a>
+</nav>
+<div class="p-4 border-t border-white/10">
+<a class="flex items-center gap-3 px-4 py-3 text-[#a19db9] hover:text-white hover:bg-white/5 rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-medium text-sm">Settings</span>
+</a>
+<div class="mt-4 flex items-center gap-3 px-4 py-2">
+<img alt="User Profile" class="w-8 h-8 rounded-full border border-white/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-liZh-KpYRjRaWiVEP3hy5qVqSsWBc01TIU9XoketciBAhkol_1011nQZPVjsuodo6G2IJgbGgnYB3-0YxEB-5kgutvdOiTIBlauYCMjauCyM2nVfy0--cqJ7D1NHhmjuwVCHpeOUsKPdOY08yygf7PpHSI1hgTXlrM1KFY8uZ79OBhcGT509c51O2TKostBj33HGO32VJ9HtW0IbzLI4COVZaRY-9CEFtDmc3I30Sm_4CQyg2R6tpV7Ko-qCvxfChwBWAiYPmpHn"/>
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white">Alex Doe</span>
+<span class="text-xs text-[#a19db9]">Free Plan</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto relative scroll-smooth p-4 md:p-8 lg:px-12">
+<!-- Mobile Header -->
+<div class="md:hidden flex justify-between items-center mb-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">all_inclusive</span>
+<h1 class="text-xl font-bold">Trinity</h1>
+</div>
+<button class="text-white p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Page Header -->
+<header class="mb-8 flex flex-col md:flex-row justify-between items-end gap-4 border-b border-white/5 pb-6">
+<div>
+<h2 class="text-3xl md:text-4xl font-bold text-white mb-2 tracking-tight neon-text">Your Daily Cosmic Reading</h2>
+<p class="text-[#a19db9] text-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                        February 7, 2026
+                    </p>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 rounded-full glass-panel border-primary/20">
+<span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+<span class="text-sm font-medium text-green-100">Planets Aligned</span>
+</div>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+<!-- Hero Section: Sign & Overview -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Main Horoscope Card -->
+<div class="glass-panel rounded-2xl p-6 md:p-8 relative overflow-hidden group">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0 opacity-40 mix-blend-overlay transition-transform duration-700 group-hover:scale-105" data-alt="Deep space nebula with stars and cosmic dust" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCbebkqDykjW-r9xGtwo_v3LowErG6QeuZhelK-8f7KsiTISCriHCzHFMLJdpDlhS1fMwZI4DQK9Sa-TMMHgpVl-DkT-ONQi4ZSMp8owRpAwBIA96o3gTCI28PNORg7MCL-F46CXdM5XiFFqzqJzEvHlhEYEyuuwNkzIlqEoyy5mlE41pHZ6tWdMa3pNmLBrD7k-2KT40z_aCY-fJwHfnDBCTkJxgaziSp_QDcTHP4EmMcj4mI5XNln3WhV1r9kKPLQG-DJsHZI4x6P'); background-size: cover; background-position: center;">
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark via-background-dark/80 to-transparent z-0"></div>
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+<div class="flex items-center gap-6">
+<div class="w-20 h-20 md:w-24 md:h-24 rounded-full glass-panel border border-primary/40 flex items-center justify-center shadow-[0_0_30px_rgba(55,19,236,0.3)] bg-black/40">
+<span class="text-5xl md:text-6xl text-primary-glow">♏</span>
+</div>
+<div>
+<h3 class="text-2xl md:text-3xl font-bold text-white mb-1">Scorpio</h3>
+<p class="text-primary-glow font-medium uppercase tracking-wider text-sm">Water Sign • Fixed</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<div class="text-right">
+<p class="text-[#a19db9] text-sm font-medium mb-1">Daily Energy</p>
+<div class="flex items-end gap-2">
+<span class="text-4xl font-bold text-white">8</span>
+<span class="text-xl text-[#a19db9] mb-1">/10</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="w-32 h-1.5 bg-white/10 rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-purple-500 w-[80%] rounded-full shadow-[0_0_10px_rgba(55,19,236,0.8)]"></div>
+</div>
+</div>
+</div>
+<div class="relative z-10 mt-8 pt-6 border-t border-white/10">
+<h4 class="text-lg font-semibold text-white mb-2">Today's Mantra</h4>
+<p class="text-xl md:text-2xl text-white/90 font-light italic leading-relaxed">"I navigate the depths with courage, allowing transformation to flow through me."</p>
+</div>
+</div>
+<!-- Quick Stats Row -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Lucky Number -->
+<div class="glass-panel rounded-xl p-4 flex flex-col items-center justify-center border border-white/5 hover:border-primary/30 transition-colors">
+<span class="text-[#a19db9] text-xs font-medium uppercase tracking-wider mb-2">Lucky Number</span>
+<span class="text-3xl font-bold text-white">7</span>
+</div>
+<!-- Lucky Color -->
+<div class="glass-panel rounded-xl p-4 flex flex-col items-center justify-center border border-white/5 hover:border-primary/30 transition-colors group">
+<span class="text-[#a19db9] text-xs font-medium uppercase tracking-wider mb-2">Lucky Color</span>
+<div class="flex items-center gap-2">
+<span class="w-4 h-4 rounded-full bg-indigo-500 shadow-[0_0_10px_indigo]"></span>
+<span class="text-xl font-bold text-white">Indigo</span>
+</div>
+</div>
+<!-- Mood -->
+<div class="glass-panel rounded-xl p-4 flex flex-col items-center justify-center border border-white/5 hover:border-primary/30 transition-colors">
+<span class="text-[#a19db9] text-xs font-medium uppercase tracking-wider mb-2">Mood</span>
+<span class="text-xl font-bold text-white">Intense</span>
+</div>
+<!-- Compatibility -->
+<div class="glass-panel rounded-xl p-4 flex flex-col items-center justify-center border border-white/5 hover:border-primary/30 transition-colors">
+<span class="text-[#a19db9] text-xs font-medium uppercase tracking-wider mb-2">Match</span>
+<span class="text-xl font-bold text-white">Pisces</span>
+</div>
+</div>
+<!-- Detailed Readings Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Love -->
+<div class="glass-panel rounded-xl p-6 border-l-4 border-l-pink-500 hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3 mb-3">
+<div class="p-2 rounded-lg bg-pink-500/20 text-pink-400">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<h4 class="text-lg font-bold text-white">Love &amp; Passion</h4>
+</div>
+<p class="text-[#a19db9] text-sm leading-relaxed">
+                                Passion is high today. You might feel a magnetic pull towards someone mysterious. Trust your intuition but don't rush into commitments just yet.
+                            </p>
+</div>
+<!-- Career -->
+<div class="glass-panel rounded-xl p-6 border-l-4 border-l-cyan-500 hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3 mb-3">
+<div class="p-2 rounded-lg bg-cyan-500/20 text-cyan-400">
+<span class="material-symbols-outlined">work</span>
+</div>
+<h4 class="text-lg font-bold text-white">Career &amp; Wealth</h4>
+</div>
+<p class="text-[#a19db9] text-sm leading-relaxed">
+                                Focus on strategic planning. A hidden opportunity may reveal itself in the afternoon. Keep your cards close to your chest for now.
+                            </p>
+</div>
+<!-- Health -->
+<div class="glass-panel rounded-xl p-6 border-l-4 border-l-green-500 hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3 mb-3">
+<div class="p-2 rounded-lg bg-green-500/20 text-green-400">
+<span class="material-symbols-outlined">self_improvement</span>
+</div>
+<h4 class="text-lg font-bold text-white">Health &amp; Wellness</h4>
+</div>
+<p class="text-[#a19db9] text-sm leading-relaxed">
+                                Your water energy needs replenishment. Hydrate and ground yourself. A short meditation session will do wonders for your nerves.
+                            </p>
+</div>
+<!-- Growth -->
+<div class="glass-panel rounded-xl p-6 border-l-4 border-l-purple-500 hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3 mb-3">
+<div class="p-2 rounded-lg bg-purple-500/20 text-purple-400">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h4 class="text-lg font-bold text-white">Personal Growth</h4>
+</div>
+<p class="text-[#a19db9] text-sm leading-relaxed">
+                                A lesson in patience arrives. What feels like a delay is actually the universe aligning the timing perfectly for you.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Sidebar Right: Numerology & Planets -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<!-- Planetary Alignments -->
+<div class="glass-panel rounded-2xl p-6">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold text-white">Planetary Alignments</h3>
+<span class="material-symbols-outlined text-[#a19db9]">public</span>
+</div>
+<div class="space-y-4">
+<!-- Planet Item -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 shadow-[0_0_10px_orange] flex items-center justify-center text-black text-xs font-bold">☉</div>
+<div class="flex flex-col">
+<span class="text-white font-medium text-sm">Sun</span>
+<span class="text-[#a19db9] text-xs">Aquarius</span>
+</div>
+</div>
+<span class="text-xs font-bold px-2 py-1 rounded bg-white/10 text-white">18°</span>
+</div>
+<!-- Planet Item -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-gradient-to-br from-gray-300 to-white shadow-[0_0_10px_white] flex items-center justify-center text-black text-xs font-bold">☾</div>
+<div class="flex flex-col">
+<span class="text-white font-medium text-sm">Moon</span>
+<span class="text-[#a19db9] text-xs">Leo</span>
+</div>
+</div>
+<span class="text-xs font-bold px-2 py-1 rounded bg-white/10 text-white">04°</span>
+</div>
+<!-- Planet Item -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-gradient-to-br from-blue-300 to-gray-400 shadow-[0_0_10px_skyblue] flex items-center justify-center text-black text-xs font-bold">☿</div>
+<div class="flex flex-col">
+<span class="text-white font-medium text-sm">Mercury</span>
+<span class="text-[#a19db9] text-xs">Capricorn</span>
+</div>
+</div>
+<span class="text-xs font-bold px-2 py-1 rounded bg-white/10 text-white">22°</span>
+</div>
+</div>
+<button class="w-full mt-4 py-2 text-xs text-primary-glow font-medium hover:text-white transition-colors flex items-center justify-center gap-1">
+                            View Full Chart <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<!-- Numerology Panel -->
+<div class="glass-panel rounded-2xl p-6 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-3 opacity-10">
+<span class="material-symbols-outlined text-6xl text-white">tag</span>
+</div>
+<h3 class="text-lg font-bold text-white mb-6 relative z-10">Numerology Insight</h3>
+<div class="grid grid-cols-2 gap-4">
+<!-- Universal Day -->
+<div class="flex flex-col gap-2">
+<span class="text-[#a19db9] text-xs uppercase tracking-wider">Universal Day</span>
+<div class="w-full aspect-square rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 border border-primary/30 flex flex-col items-center justify-center relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/20 blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="text-5xl font-bold text-white relative z-10">9</span>
+<span class="text-[10px] text-white/70 uppercase tracking-widest mt-1 relative z-10">Completion</span>
+</div>
+</div>
+<!-- Personal Day -->
+<div class="flex flex-col gap-2">
+<span class="text-[#a19db9] text-xs uppercase tracking-wider">Personal Day</span>
+<div class="w-full aspect-square rounded-2xl bg-gradient-to-br from-purple-500/20 to-purple-500/5 border border-purple-500/30 flex flex-col items-center justify-center relative overflow-hidden group">
+<div class="absolute inset-0 bg-purple-500/20 blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="text-5xl font-bold text-white relative z-10">3</span>
+<span class="text-[10px] text-white/70 uppercase tracking-widest mt-1 relative z-10">Creativity</span>
+</div>
+</div>
+</div>
+<div class="mt-4 p-3 rounded-xl bg-white/5 border border-white/5 text-xs text-[#a19db9] leading-relaxed">
+                            Today brings a powerful mix of endings and creative beginnings. Let go of what doesn't serve you to make space for new ideas.
+                        </div>
+</div>
+<!-- Promo/Upgrade Small Card -->
+<div class="glass-panel rounded-2xl p-6 bg-gradient-to-br from-primary/20 to-transparent border-primary/30">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-300">diamond</span>
+<div>
+<h4 class="text-white font-bold text-sm mb-1">Unlock Transit Details</h4>
+<p class="text-[#a19db9] text-xs mb-3">Get in-depth analysis of how planetary movements affect your chart.</p>
+<button class="bg-primary hover:bg-primary-glow text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors shadow-lg shadow-primary/30">
+                                    Upgrade to Premium
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Cosmic Footer Tip -->
+<div class="glass-panel rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6 border border-amber-500/20 relative overflow-hidden">
+<!-- Ambient Gold Glow -->
+<div class="absolute -left-10 top-1/2 -translate-y-1/2 w-40 h-40 bg-amber-500/10 blur-[60px] rounded-full pointer-events-none"></div>
+<div class="flex items-center gap-4 relative z-10">
+<div class="p-3 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<div>
+<h3 class="text-amber-100 font-bold text-lg">Cosmic Tip of the Day</h3>
+<p class="text-amber-200/60 text-sm">Daily wisdom to guide your path</p>
+</div>
+</div>
+<div class="flex-1 text-center md:text-right relative z-10">
+<p class="text-white/90 text-lg md:text-xl font-light italic">"The universe whispers to those who listen. Silence is your loudest answer today."</p>
+</div>
+</div>
+<!-- Footer Links -->
+<footer class="mt-12 mb-6 flex flex-col md:flex-row justify-between items-center text-[#a19db9] text-xs border-t border-white/5 pt-6">
+<p>© 2026 Trinity. All rights reserved.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-white transition-colors" href="#">Support</a>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

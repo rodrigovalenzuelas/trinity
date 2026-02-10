@@ -1,26 +1,227 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ====================================
+   TRINITY COSMIC THEME
+   Extracted from Stitch designs
+   ==================================== */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+:root {
+  /* Core Colors */
+  --primary: #9213ec;
+  --accent-cyan: #00f0ff;
+  --accent-gold: #ffd700;
+  --background-dark: #0a0a1a;
+  --surface-dark: #151118;
+  --background-gradient-end: #1a0a2e;
+  
+  /* Light mode (fallback) */
+  --background: #f7f6f8;
+  --foreground: #171717;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: var(--background-dark);
     --foreground: #ededed;
   }
 }
 
+/* TailwindCSS v4 Theme Configuration */
+@theme inline {
+  --color-primary: var(--primary);
+  --color-accent-cyan: var(--accent-cyan);
+  --color-accent-gold: var(--accent-gold);
+  --color-background: var(--background);
+  --color-background-dark: var(--background-dark);
+  --color-surface-dark: var(--surface-dark);
+  --color-foreground: var(--foreground);
+  --font-sans: 'Space Grotesk', var(--font-geist-sans), sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+}
+
+/* Base Styles */
 body {
-  background: var(--background);
+  font-family: 'Space Grotesk', sans-serif;
+  background: linear-gradient(to bottom, var(--background-dark), var(--background-gradient-end));
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* ====================================
+   GLASSMORPHISM COMPONENTS
+   ==================================== */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.glass-header {
+  background: rgba(10, 10, 26, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ====================================
+   GRADIENT TEXT EFFECTS
+   ==================================== */
+
+.text-gradient-gold {
+  background: linear-gradient(to right, #BF953F, #FCF6BA, #BF953F);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  background-size: 200% auto;
+  animation: shine 5s linear infinite;
+}
+
+.text-gradient-purple {
+  background: linear-gradient(to right, #9213ec, #00f0ff, #9213ec);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ====================================
+   NEON SHADOW EFFECTS
+   ==================================== */
+
+.shadow-neon-purple {
+  box-shadow: 0 0 20px rgba(146, 19, 236, 0.5);
+}
+
+.shadow-neon-cyan {
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+}
+
+.shadow-neon-gold {
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+/* ====================================
+   BACKGROUND EFFECTS
+   ==================================== */
+
+.bg-mystic-gradient {
+  background: linear-gradient(to bottom, #0a0a1a, #1a0a2e);
+}
+
+.bg-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
+
+/* ====================================
+   ANIMATIONS
+   ==================================== */
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(146, 19, 236, 0.4);
+  }
+  50% { 
+    box-shadow: 0 0 40px rgba(146, 19, 236, 0.8);
+  }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 7s ease-in-out infinite 1s;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 60s linear infinite;
+}
+
+/* ====================================
+   BUTTON STYLES
+   ==================================== */
+
+.btn-primary {
+  @apply flex items-center justify-center px-6 py-3 rounded-xl font-bold text-white transition-all;
+  background: var(--primary);
+}
+
+.btn-primary:hover {
+  @apply scale-105;
+  box-shadow: 0 0 20px rgba(146, 19, 236, 0.5);
+}
+
+.btn-glass {
+  @apply flex items-center justify-center px-6 py-3 rounded-xl font-bold text-white transition-all;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-glass:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ====================================
+   INPUT STYLES
+   ==================================== */
+
+.input-glass {
+  @apply w-full px-4 py-3 rounded-xl text-white placeholder-gray-500;
+  background: rgba(21, 17, 24, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+.input-glass:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 15px rgba(146, 19, 236, 0.3);
+}
+
+/* ====================================
+   SCROLLBAR STYLING
+   ==================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(146, 19, 236, 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
 }

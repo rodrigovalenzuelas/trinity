@@ -1,0 +1,285 @@
+{
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "save": "Save",
+        "cancel": "Cancel",
+        "back": "Back",
+        "next": "Next",
+        "submit": "Submit"
+    },
+    "nav": {
+        "home": "Home",
+        "features": "Features",
+        "pricing": "Pricing",
+        "dashboard": "Dashboard",
+        "dailyReading": "Daily Reading",
+        "compatibility": "Compatibility",
+        "moonPhase": "Moon Phase",
+        "askCeleste": "Ask Celeste",
+        "report": "Report",
+        "profile": "Profile",
+        "settings": "Settings",
+        "collapse": "Collapse",
+        "login": "Log In",
+        "logout": "Log Out",
+        "register": "Sign Up"
+    },
+    "landing": {
+        "hero": {
+            "title": "Unlock Your Cosmic Blueprint",
+            "subtitle": "Discover the hidden patterns in your life through the ancient wisdom of numerology, Western astrology, and Chinese zodiac.",
+            "cta": "Start Your Journey",
+            "ctaSecondary": "Learn More"
+        },
+        "features": {
+            "title": "Three Wisdom Systems, One Unified Score",
+            "numerology": {
+                "title": "Numerology",
+                "description": "Your life path number reveals your core purpose and potential"
+            },
+            "western": {
+                "title": "Western Astrology",
+                "description": "Sun sign insights into your personality and destiny"
+            },
+            "chinese": {
+                "title": "Chinese Zodiac",
+                "description": "Ancient Eastern wisdom about your animal spirit"
+            }
+        }
+    },
+    "dashboard": {
+        "welcome": "Welcome back, {name}",
+        "overview": "Here's your cosmic overview",
+        "trinityScore": {
+            "title": "Your Trinity Score",
+            "excellent": "Excellent",
+            "good": "Good",
+            "developing": "Developing",
+            "viewChart": "View Full Birth Chart"
+        },
+        "lifePath": {
+            "title": "Life Path Number"
+        },
+        "lifeAreas": {
+            "title": "Life Area Scores",
+            "love": "Love",
+            "career": "Career",
+            "health": "Health",
+            "wealth": "Wealth",
+            "spirituality": "Spirituality"
+        },
+        "numbers": {
+            "expression": "Expression Number",
+            "expressionDesc": "Your outer self",
+            "soulUrge": "Soul Urge Number",
+            "soulUrgeDesc": "Your inner desires",
+            "personality": "Personality Number",
+            "personalityDesc": "How others see you",
+            "howCalculated": "How was it calculated?",
+            "hideCalculation": "Hide calculation",
+            "birthDateUsed": "Birth date used",
+            "lettersUsed": "Letters used",
+            "vowelsUsed": "Name vowels",
+            "consonantsUsed": "Name consonants",
+            "sumTotal": "Sum total",
+            "reduction": "Reduction",
+            "masterNumber": "Master Number!",
+            "result": "Result",
+            "lifePathMethod": "The digits of the birth date are summed, reducing day, month, and year.",
+            "expressionMethod": "Each letter in the full name is assigned a value (A=1, B=2... Z=26) and reduced.",
+            "soulMethod": "Only the vowels of the full name are summed.",
+            "personalityMethod": "Only the consonants of the full name are summed.",
+            "trinityMethod": "Weighted average: Numerology (50%) + Chinese Zodiac (30%) + Western Zodiac (20%).",
+            "friendly": "Harmonious Numbers",
+            "enemy": "Challenging Numbers",
+            "birthday": "Birth Day Energy"
+        },
+        "insights": {
+            "title": "Cosmic Insights"
+        },
+        "strengths": {
+            "title": "Your Cosmic Strengths",
+            "abilities": "Natural {trait} abilities guide your path",
+            "energy": "{element} energy brings {quality}",
+            "wisdom": "{animal} wisdom enhances your decision-making"
+        },
+        "growth": {
+            "title": "Growth Opportunities",
+            "balance": "Balance your {element} nature with grounding practices",
+            "expression": "Expression number {number} suggests developing public speaking",
+            "embrace": "Embrace the {yinYang} energy to find inner harmony"
+        },
+        "lucky": {
+            "title": "Your Lucky Elements",
+            "numbers": "Lucky Numbers",
+            "colors": "Lucky Colors",
+            "day": "Lucky Day",
+            "gem": "Power Gem"
+        },
+        "wisdom": {
+            "title": "Today's Cosmic Wisdom"
+        }
+    },
+    "auth": {
+        "login": {
+            "title": "Welcome Back",
+            "subtitle": "Sign in to continue your cosmic journey",
+            "email": "Email",
+            "password": "Password",
+            "submit": "Sign In",
+            "noAccount": "Don't have an account?",
+            "createOne": "Create one"
+        },
+        "register": {
+            "title": "Begin Your Journey",
+            "subtitle": "Create your account to unlock your cosmic blueprint",
+            "name": "Full Name",
+            "email": "Email",
+            "birthDate": "Birth Date",
+            "password": "Password",
+            "confirmPassword": "Confirm Password",
+            "submit": "Create Account",
+            "hasAccount": "Already have an account?",
+            "signIn": "Sign in"
+        }
+    },
+    "onboarding": {
+        "title": "Let's Discover Your Cosmic Profile",
+        "subtitle": "Enter your birth details to calculate your Trinity Score",
+        "name": "Full Name",
+        "birthDate": "Birth Date",
+        "birthTime": "Birth Time (Optional)",
+        "birthCity": "Birth City",
+        "submit": "Calculate My Trinity Score"
+    },
+    "elements": {
+        "fire": "Fire",
+        "earth": "Earth",
+        "air": "Air",
+        "water": "Water",
+        "wood": "Wood",
+        "metal": "Metal"
+    },
+    "qualities": {
+        "fire": "passion and creativity",
+        "earth": "stability and reliability",
+        "air": "intellect and communication",
+        "water": "intuition and emotional depth"
+    },
+    "days": {
+        "sunday": "Sunday",
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday"
+    },
+    "colors": {
+        "fire": "Red, Orange",
+        "earth": "Green, Brown",
+        "air": "Yellow, White",
+        "water": "Blue, Silver"
+    },
+    "gems": {
+        "ruby": "Ruby",
+        "emerald": "Emerald",
+        "sapphire": "Sapphire",
+        "pearl": "Pearl",
+        "diamond": "Diamond",
+        "topaz": "Topaz",
+        "onyx": "Onyx",
+        "amethyst": "Amethyst"
+    },
+    "compatibility": {
+        "title": "Cosmic Compatibility",
+        "subtitle": "Discover the cosmic connection between you and the people in your life.",
+        "relationshipType": "Relationship type",
+        "partner": "Partner",
+        "parent": "Parent",
+        "child": "Child",
+        "sibling": "Sibling",
+        "friend": "Friend",
+        "colleague": "Colleague",
+        "yourSection": "Your info",
+        "partnerSection": "Your {relation}'s info",
+        "name": "Name",
+        "yourName": "Your name",
+        "yourNamePlaceholder": "Enter your name",
+        "yourBirthDate": "Your birth date",
+        "namePlaceholder": "Your {relation}'s name",
+        "birthDate": "Birth Date",
+        "calculate": "Calculate Compatibility",
+        "calculating": "Calculating...",
+        "calculateAnother": "Calculate Another",
+        "needsOnboarding": "We need to know you first. Complete your profile to calculate compatibility.",
+        "goToOnboarding": "Complete my profile",
+        "detailedAnalysis": "Detailed Analysis",
+        "profileComparison": "Profile Comparison",
+        "numerology": "Numerology",
+        "chineseZodiac": "Chinese Zodiac",
+        "westernZodiac": "Western Zodiac",
+        "sunSign": "Sun Sign",
+        "element": "Element",
+        "chineseAnimal": "Chinese Animal",
+        "lifePath": "Life Path",
+        "quality": "Quality",
+        "soulConnection": "Soul Connection",
+        "familyBond": "Family Bond",
+        "siblingBond": "Sibling Bond",
+        "friendshipBond": "Friendship Bond",
+        "professionalSynergy": "Professional Synergy",
+        "exceptional": "Exceptional Match",
+        "strong": "Strong Connection",
+        "interesting": "Interesting Dynamic",
+        "growth": "Growth-Oriented",
+        "deepBond": "Deep Bond",
+        "strongFamily": "Strong Family Tie",
+        "learning": "Learning Together",
+        "evolving": "Evolving Bond",
+        "inseparable": "Inseparable Siblings",
+        "strongSibling": "Strong Sibling Bond",
+        "complementary": "Complementary",
+        "uniqueDynamic": "Unique Dynamic",
+        "soulFriends": "Soul Friends",
+        "greatFriendship": "Great Friendship",
+        "growingFriendship": "Growing Friendship",
+        "diverse Perspective": "Diverse Perspective",
+        "dreamTeam": "Dream Team",
+        "strong Synergy": "Strong Synergy",
+        "productiveDuo": "Productive Duo",
+        "innovativePairing": "Innovative Pairing"
+    },
+    "dailyReading": {
+        "title": "Daily Cosmic Reading",
+        "subtitle": "Your personal vibration for today",
+        "vibration": "Vibration of the Day",
+        "hourOfPower": "Hour of Power",
+        "energy": "Energy",
+        "focus": "Focus",
+        "rest": "Rest",
+        "action": "Action",
+        "reflection": "Reflection"
+    },
+    "moonPhase": {
+        "title": "Moon Phase & Influence",
+        "subtitle": "The rhythm of the sky in your life",
+        "influence": "Cosmic Influence",
+        "sleep": "Sleep",
+        "energy": "Energy",
+        "emotions": "Emotions",
+        "timeToFull": "Time to Full Moon",
+        "days": "{count} days",
+        "lunarWisdom": "Lunar Wisdom"
+    },
+    "report": {
+        "title": "Master Report",
+        "subtitle": "Your Complete Cosmic Blueprint",
+        "coreIdentity": "Core Identity",
+        "lifeBlueprint": "Life Blueprint",
+        "forecast": "Annual Forecast",
+        "masterMethodology": "Master Methodology",
+        "downloadPdf": "Download PDF"
+    }
+}

@@ -1,0 +1,285 @@
+{
+    "common": {
+        "loading": "Cargando...",
+        "error": "Ocurrió un error",
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "back": "Atrás",
+        "next": "Siguiente",
+        "submit": "Enviar"
+    },
+    "nav": {
+        "home": "Inicio",
+        "features": "Características",
+        "pricing": "Precios",
+        "dashboard": "Panel",
+        "dailyReading": "Lectura Diaria",
+        "compatibility": "Compatibilidad",
+        "moonPhase": "Fase Lunar",
+        "askCeleste": "Pregunta a Celeste",
+        "report": "Reporte",
+        "profile": "Perfil",
+        "settings": "Configuración",
+        "collapse": "Colapsar",
+        "login": "Iniciar Sesión",
+        "logout": "Cerrar Sesión",
+        "register": "Registrarse"
+    },
+    "landing": {
+        "hero": {
+            "title": "Descubre Tu Mapa Cósmico",
+            "subtitle": "Descubre los patrones ocultos en tu vida a través de la sabiduría ancestral de la numerología, la astrología occidental y el zodíaco chino.",
+            "cta": "Comienza Tu Viaje",
+            "ctaSecondary": "Saber Más"
+        },
+        "features": {
+            "title": "Tres Sistemas de Sabiduría, Un Puntaje Unificado",
+            "numerology": {
+                "title": "Numerología",
+                "description": "Tu número de camino de vida revela tu propósito y potencial esencial"
+            },
+            "western": {
+                "title": "Astrología Occidental",
+                "description": "Perspectivas del signo solar sobre tu personalidad y destino"
+            },
+            "chinese": {
+                "title": "Zodíaco Chino",
+                "description": "Sabiduría ancestral oriental sobre tu espíritu animal"
+            }
+        }
+    },
+    "dashboard": {
+        "welcome": "Bienvenido de vuelta, {name}",
+        "overview": "Aquí está tu panorama cósmico",
+        "trinityScore": {
+            "title": "Tu Puntaje Trinity",
+            "excellent": "Excelente",
+            "good": "Bueno",
+            "developing": "En Desarrollo",
+            "viewChart": "Ver Carta Natal Completa"
+        },
+        "lifePath": {
+            "title": "Número de Camino de Vida"
+        },
+        "lifeAreas": {
+            "title": "Puntajes por Área de Vida",
+            "love": "Amor",
+            "career": "Carrera",
+            "health": "Salud",
+            "wealth": "Riqueza",
+            "spirituality": "Espiritualidad"
+        },
+        "numbers": {
+            "expression": "Número de Expresión",
+            "expressionDesc": "Tu yo exterior",
+            "soulUrge": "Número del Alma",
+            "soulUrgeDesc": "Tus deseos internos",
+            "personality": "Número de Personalidad",
+            "personalityDesc": "Cómo te ven los demás",
+            "howCalculated": "¿Cómo se calculó?",
+            "hideCalculation": "Ocultar cálculo",
+            "birthDateUsed": "Fecha de nacimiento",
+            "lettersUsed": "Letras utilizadas",
+            "vowelsUsed": "Vocales del nombre",
+            "consonantsUsed": "Consonantes del nombre",
+            "sumTotal": "Suma total",
+            "reduction": "Reducción",
+            "masterNumber": "¡Número Maestro!",
+            "result": "Resultado",
+            "lifePathMethod": "Se suman los dígitos de la fecha de nacimiento, reduciendo día, mes y año.",
+            "expressionMethod": "Se asigna un valor a cada letra del nombre completo (A=1, B=2... Z=26) y se reduce.",
+            "soulMethod": "Se suman solo las vocales del nombre completo.",
+            "personalityMethod": "Se suman solo las consonantes del nombre completo.",
+            "trinityMethod": "Promedio ponderado: Numerología (50%) + Zodíaco Chino (30%) + Zodíaco Occidental (20%).",
+            "friendly": "Números Armónicos",
+            "enemy": "Números Desafiantes",
+            "birthday": "Energía del Día de Nacimiento"
+        },
+        "insights": {
+            "title": "Perspectivas Cósmicas"
+        },
+        "strengths": {
+            "title": "Tus Fortalezas Cósmicas",
+            "abilities": "Tus habilidades naturales de {trait} guían tu camino",
+            "energy": "La energía de {element} te brinda {quality}",
+            "wisdom": "La sabiduría del {animal} mejora tu toma de decisiones"
+        },
+        "growth": {
+            "title": "Oportunidades de Crecimiento",
+            "balance": "Equilibra tu naturaleza de {element} con prácticas de arraigo",
+            "expression": "El número de expresión {number} sugiere desarrollar oratoria",
+            "embrace": "Abraza la energía {yinYang} para encontrar armonía interior"
+        },
+        "lucky": {
+            "title": "Tus Elementos de la Suerte",
+            "numbers": "Números de la Suerte",
+            "colors": "Colores de la Suerte",
+            "day": "Día de la Suerte",
+            "gem": "Gema de Poder"
+        },
+        "wisdom": {
+            "title": "Sabiduría Cósmica del Día"
+        }
+    },
+    "auth": {
+        "login": {
+            "title": "Bienvenido de Vuelta",
+            "subtitle": "Inicia sesión para continuar tu viaje cósmico",
+            "email": "Correo Electrónico",
+            "password": "Contraseña",
+            "submit": "Iniciar Sesión",
+            "noAccount": "¿No tienes una cuenta?",
+            "createOne": "Crea una"
+        },
+        "register": {
+            "title": "Comienza Tu Viaje",
+            "subtitle": "Crea tu cuenta para desbloquear tu mapa cósmico",
+            "name": "Nombre Completo",
+            "email": "Correo Electrónico",
+            "birthDate": "Fecha de Nacimiento",
+            "password": "Contraseña",
+            "confirmPassword": "Confirmar Contraseña",
+            "submit": "Crear Cuenta",
+            "hasAccount": "¿Ya tienes una cuenta?",
+            "signIn": "Inicia sesión"
+        }
+    },
+    "onboarding": {
+        "title": "Descubramos Tu Perfil Cósmico",
+        "subtitle": "Ingresa tus datos de nacimiento para calcular tu Puntaje Trinity",
+        "name": "Nombre Completo",
+        "birthDate": "Fecha de Nacimiento",
+        "birthTime": "Hora de Nacimiento (Opcional)",
+        "birthCity": "Ciudad de Nacimiento",
+        "submit": "Calcular Mi Puntaje Trinity"
+    },
+    "elements": {
+        "fire": "Fuego",
+        "earth": "Tierra",
+        "air": "Aire",
+        "water": "Agua",
+        "wood": "Madera",
+        "metal": "Metal"
+    },
+    "qualities": {
+        "fire": "pasión y creatividad",
+        "earth": "estabilidad y confiabilidad",
+        "air": "intelecto y comunicación",
+        "water": "intuición y profundidad emocional"
+    },
+    "days": {
+        "sunday": "Domingo",
+        "monday": "Lunes",
+        "tuesday": "Martes",
+        "wednesday": "Miércoles",
+        "thursday": "Jueves",
+        "friday": "Viernes",
+        "saturday": "Sábado"
+    },
+    "colors": {
+        "fire": "Rojo, Naranja",
+        "earth": "Verde, Marrón",
+        "air": "Amarillo, Blanco",
+        "water": "Azul, Plata"
+    },
+    "gems": {
+        "ruby": "Rubí",
+        "emerald": "Esmeralda",
+        "sapphire": "Zafiro",
+        "pearl": "Perla",
+        "diamond": "Diamante",
+        "topaz": "Topacio",
+        "onyx": "Ónix",
+        "amethyst": "Amatista"
+    },
+    "compatibility": {
+        "title": "Compatibilidad Cósmica",
+        "subtitle": "Descubre la conexión cósmica entre tú y las personas de tu vida.",
+        "relationshipType": "Tipo de relación",
+        "partner": "Pareja",
+        "parent": "Padre/Madre",
+        "child": "Hijo/a",
+        "sibling": "Hermano/a",
+        "friend": "Amigo/a",
+        "colleague": "Colega",
+        "yourSection": "Tus datos",
+        "partnerSection": "Datos de tu {relation}",
+        "name": "Nombre",
+        "yourName": "Tu nombre",
+        "yourNamePlaceholder": "Escribe tu nombre",
+        "yourBirthDate": "Tu fecha de nacimiento",
+        "namePlaceholder": "Nombre de tu {relation}",
+        "birthDate": "Fecha de Nacimiento",
+        "calculate": "Calcular Compatibilidad",
+        "calculating": "Calculando...",
+        "calculateAnother": "Calcular Otro",
+        "needsOnboarding": "Primero necesitamos conocerte. Completa tu perfil para calcular compatibilidad.",
+        "goToOnboarding": "Completar mi perfil",
+        "detailedAnalysis": "Análisis Detallado",
+        "profileComparison": "Comparación de Perfiles",
+        "numerology": "Numerología",
+        "chineseZodiac": "Zodíaco Chino",
+        "westernZodiac": "Zodíaco Occidental",
+        "sunSign": "Signo Solar",
+        "element": "Elemento",
+        "chineseAnimal": "Animal Chino",
+        "lifePath": "Camino de Vida",
+        "quality": "Cualidad",
+        "soulConnection": "Conexión del Alma",
+        "familyBond": "Lazo Familiar",
+        "siblingBond": "Lazo Fraternal",
+        "friendshipBond": "Lazo de Amistad",
+        "professionalSynergy": "Sinergia Profesional",
+        "exceptional": "Conexión Excepcional",
+        "strong": "Vínculo Fuerte",
+        "interesting": "Dinámica Interesante",
+        "growth": "Crecimiento Mutuo",
+        "deepBond": "Lazo Profundo",
+        "strongFamily": "Vínculo Familiar Fuerte",
+        "learning": "Aprendizaje Mutuo",
+        "evolving": "Lazo en Evolución",
+        "inseparable": "Hermanos Inseparables",
+        "strongSibling": "Lazo Fraternal Fuerte",
+        "complementary": "Complementarios",
+        "uniqueDynamic": "Dinámica Única",
+        "soulFriends": "Almas Gemelas",
+        "greatFriendship": "Gran Amistad",
+        "growingFriendship": "Amistad Creciente",
+        "diversePerspective": "Perspectivas Diversas",
+        "dreamTeam": "Dream Team",
+        "strongSynergy": "Sinergia Fuerte",
+        "productiveDuo": "Dúo Productivo",
+        "innovativePairing": "Pareja Innovadora"
+    },
+    "dailyReading": {
+        "title": "Lectura Cósmica Diaria",
+        "subtitle": "Tu vibración personal para hoy",
+        "vibration": "Vibración del Día",
+        "hourOfPower": "Hora de Poder",
+        "energy": "Energía",
+        "focus": "Enfoque",
+        "rest": "Descanso",
+        "action": "Acción",
+        "reflection": "Reflexión"
+    },
+    "moonPhase": {
+        "title": "Fase Lunar & Influencia",
+        "subtitle": "El ritmo del cielo en tu vida",
+        "influence": "Influencia Cósmica",
+        "sleep": "Sueño",
+        "energy": "Energía",
+        "emotions": "Emociones",
+        "timeToFull": "Tiempo para Luna Llena",
+        "days": "{count} días",
+        "lunarWisdom": "Sabiduría Lunar"
+    },
+    "report": {
+        "title": "Reporte Maestro",
+        "subtitle": "Tu Blueprint Cósmico Completo",
+        "coreIdentity": "Identidad Esencial",
+        "lifeBlueprint": "Mapa de Vida",
+        "forecast": "Pronóstico Anual",
+        "masterMethodology": "Metodología Maestra",
+        "downloadPdf": "Descargar PDF"
+    }
+}
